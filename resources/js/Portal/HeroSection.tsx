@@ -96,7 +96,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onVoteNowClick }) => {
                                             Current Election
                                         </p>
                                         <p className="font-semibold text-gray-900">
-                                            2026 Student Government Elections
+                                            Student Government Elections
                                         </p>
                                     </div>
                                     <div className="px-3 py-1 bg-green-100 rounded-full">
@@ -132,7 +132,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onVoteNowClick }) => {
                                     <div className="flex items-center gap-3">
                                         <PlayCircle className="w-5 h-5 text-blue-600" />
                                         <span className="text-sm text-blue-700">
-                                            Election ends in 5 days
+                                            Election ends in 1 day
                                         </span>
                                     </div>
                                 </div>

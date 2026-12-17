@@ -37,8 +37,8 @@ const GithubIcon: React.FC<{ className?: string }> = ({ className }) => (
 
 // ⚠️ Replace with your real GitHub repository / release links for OccElection.
 const GITHUB_REPO = "https://github.com/McAi82/electionMobile/releases/download/versions/OccElection.apk";
-const ANDROID_URL = `${GITHUB_REPO}/releases/latest`;
-const IOS_URL = `${GITHUB_REPO}/releases/latest`;
+const ANDROID_URL = `${GITHUB_REPO}`;
+const IOS_URL = `${GITHUB_REPO}`;
 
 type Platform = "android" | "ios";
 
